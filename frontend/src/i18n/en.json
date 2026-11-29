@@ -1,0 +1,20 @@
+{
+  "app_title": "BreatheBetter",
+  "tagline": "Personalized Winter Smog & Air Quality Assistant",
+  "demo_household": "Load Demo Household",
+  "edit_profile": "Edit Household Profile",
+  "show_math": "Show the Math",
+  "limitations": "Honest Limitations",
+  "today_dose": "Today's Inhaled Dose",
+  "dose_subtext": "Micrograms of PM2.5 breathed into your lungs across all locations",
+  "exposure_vs_emissions": "Routine Swapper",
+  "swapper_subtext": "See how personal exposure diverges from street emissions prevented",
+  "iaq_ladder": "Indoor Air Quality Ladder",
+  "iaq_subtext": "Budget-aware actions with computed ACH for your specific room",
+  "forecast_trend": "48-Hour Forecast & Ventilation Window",
+  "coaching_routine": "AI Daily Action Plan",
+  "no_safe_window": "No Safe Window Today",
+  "keep_closed": "Keep windows closed today. Outdoor pollution exceeds indoor levels.",
+  "clean_room": "Designate a clean room and minimize door openings.",
+  "rwa_card": "Generate WhatsApp RWA Card"
+}

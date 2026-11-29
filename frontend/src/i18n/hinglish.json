@@ -1,0 +1,20 @@
+{
+  "app_title": "BreatheBetter",
+  "tagline": "Personalized Winter Smog & Urban Pollution Assistant",
+  "demo_household": "Load Demo Household",
+  "edit_profile": "Edit Household Profile",
+  "show_math": "Show the Math",
+  "limitations": "Limitations & Disclaimers",
+  "today_dose": "Today's Inhaled Dose",
+  "dose_subtext": "Ghar, transit aur outdoor mein actual breathed in PM2.5 (micrograms)",
+  "exposure_vs_emissions": "Routine Swapper",
+  "swapper_subtext": "Check karein: Personal exposure kam hui ya street emissions?",
+  "iaq_ladder": "Indoor Air Quality Ladder",
+  "iaq_subtext": "Aapke room volume ke basis par calculated ACH aur budget hacks",
+  "forecast_trend": "48-Hour Forecast & Safe Ventilation Window",
+  "coaching_routine": "AI Daily Action Plan",
+  "no_safe_window": "Aaj Koi Safe Window Nahi Hai",
+  "keep_closed": "Aaj windows band rakhein; bahar ka pollution continuously high hai.",
+  "clean_room": "Ghar mein ek designated clean room banayein.",
+  "rwa_card": "Generate WhatsApp RWA Card"
+}

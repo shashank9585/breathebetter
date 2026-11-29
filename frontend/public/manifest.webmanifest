@@ -1,0 +1,10 @@
+{
+  "name": "BreatheBetter",
+  "short_name": "BreatheBetter",
+  "description": "Privacy-first urban air quality planning",
+  "theme_color": "#0f172a",
+  "background_color": "#f8fafc",
+  "display": "standalone",
+  "start_url": "/",
+  "scope": "/"
+}
